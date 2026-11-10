@@ -14,7 +14,7 @@ This project follows [Semantic Versioning 2.0.0](https://semver.org/):
 
 ## Current Version
 
-3.3.0
+3.4.0
 
 ## Changelog
 
