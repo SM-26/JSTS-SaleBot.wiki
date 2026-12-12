@@ -12,6 +12,7 @@
 *   [Config](Config)
 *   [Rollout](Rollout)
 *   [Catch-up](Catch-up)
+*   [Tips](Tips)
 
 **Running the bot**
 
